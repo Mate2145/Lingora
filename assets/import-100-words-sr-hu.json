@@ -1,0 +1,711 @@
+{
+  "source_code": "sr",
+  "target_code": "hu",
+  "lesson_title": "Core 100 - Everyday Serbian to Hungarian",
+  "unit": 1,
+  "order_index": 1,
+  "lesson_word_weight": 1,
+  "assign_to_lesson": true,
+  "entries": [
+    {
+      "source_lemma": "kuca",
+      "target_lemma": "haz",
+      "pos": "noun",
+      "frequency_rank": 1,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "stan",
+      "target_lemma": "lakas",
+      "pos": "noun",
+      "frequency_rank": 2,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "grad",
+      "target_lemma": "varos",
+      "pos": "noun",
+      "frequency_rank": 3,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "selo",
+      "target_lemma": "falu",
+      "pos": "noun",
+      "frequency_rank": 4,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "ulica",
+      "target_lemma": "utca",
+      "pos": "noun",
+      "frequency_rank": 5,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "put",
+      "target_lemma": "ut",
+      "pos": "noun",
+      "frequency_rank": 6,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "skola",
+      "target_lemma": "iskola",
+      "pos": "noun",
+      "frequency_rank": 7,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "knjiga",
+      "target_lemma": "konyv",
+      "pos": "noun",
+      "frequency_rank": 8,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "sto",
+      "target_lemma": "asztal",
+      "pos": "noun",
+      "frequency_rank": 9,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "stolica",
+      "target_lemma": "szek",
+      "pos": "noun",
+      "frequency_rank": 10,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "prozor",
+      "target_lemma": "ablak",
+      "pos": "noun",
+      "frequency_rank": 11,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "vrata",
+      "target_lemma": "ajto",
+      "pos": "noun",
+      "frequency_rank": 12,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "voda",
+      "target_lemma": "viz",
+      "pos": "noun",
+      "frequency_rank": 13,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "hleb",
+      "target_lemma": "kenyer",
+      "pos": "noun",
+      "frequency_rank": 14,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "mleko",
+      "target_lemma": "tej",
+      "pos": "noun",
+      "frequency_rank": 15,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "meso",
+      "target_lemma": "hus",
+      "pos": "noun",
+      "frequency_rank": 16,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "riba",
+      "target_lemma": "hal",
+      "pos": "noun",
+      "frequency_rank": 17,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "jabuka",
+      "target_lemma": "alma",
+      "pos": "noun",
+      "frequency_rank": 18,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "pas",
+      "target_lemma": "kutya",
+      "pos": "noun",
+      "frequency_rank": 19,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "macka",
+      "target_lemma": "macska",
+      "pos": "noun",
+      "frequency_rank": 20,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "covek",
+      "target_lemma": "ember",
+      "pos": "noun",
+      "frequency_rank": 21,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "zena",
+      "target_lemma": "no",
+      "pos": "noun",
+      "frequency_rank": 22,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "dete",
+      "target_lemma": "gyerek",
+      "pos": "noun",
+      "frequency_rank": 23,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "prijatelj",
+      "target_lemma": "barat",
+      "pos": "noun",
+      "frequency_rank": 24,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "porodica",
+      "target_lemma": "csalad",
+      "pos": "noun",
+      "frequency_rank": 25,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "majka",
+      "target_lemma": "anya",
+      "pos": "noun",
+      "frequency_rank": 26,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "otac",
+      "target_lemma": "apa",
+      "pos": "noun",
+      "frequency_rank": 27,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "brat",
+      "target_lemma": "fiver",
+      "pos": "noun",
+      "frequency_rank": 28,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "sestra",
+      "target_lemma": "nover",
+      "pos": "noun",
+      "frequency_rank": 29,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "dan",
+      "target_lemma": "nap",
+      "pos": "noun",
+      "frequency_rank": 30,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "noc",
+      "target_lemma": "ejjel",
+      "pos": "noun",
+      "frequency_rank": 31,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "jutro",
+      "target_lemma": "reggel",
+      "pos": "noun",
+      "frequency_rank": 32,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "vece",
+      "target_lemma": "este",
+      "pos": "noun",
+      "frequency_rank": 33,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "vreme",
+      "target_lemma": "ido",
+      "pos": "noun",
+      "frequency_rank": 34,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "mesec",
+      "target_lemma": "hold",
+      "pos": "noun",
+      "frequency_rank": 35,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "zvezda",
+      "target_lemma": "csillag",
+      "pos": "noun",
+      "frequency_rank": 36,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "kisa",
+      "target_lemma": "eso",
+      "pos": "noun",
+      "frequency_rank": 37,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "sneg",
+      "target_lemma": "ho",
+      "pos": "noun",
+      "frequency_rank": 38,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "vetar",
+      "target_lemma": "szel",
+      "pos": "noun",
+      "frequency_rank": 39,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "topao",
+      "target_lemma": "meleg",
+      "pos": "adjective",
+      "frequency_rank": 40,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "hladan",
+      "target_lemma": "hideg",
+      "pos": "adjective",
+      "frequency_rank": 41,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "brz",
+      "target_lemma": "gyors",
+      "pos": "adjective",
+      "frequency_rank": 42,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "spor",
+      "target_lemma": "lassu",
+      "pos": "adjective",
+      "frequency_rank": 43,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "veliki",
+      "target_lemma": "nagy",
+      "pos": "adjective",
+      "frequency_rank": 44,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "mali",
+      "target_lemma": "kicsi",
+      "pos": "adjective",
+      "frequency_rank": 45,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "dobar",
+      "target_lemma": "jo",
+      "pos": "adjective",
+      "frequency_rank": 46,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "los",
+      "target_lemma": "rossz",
+      "pos": "adjective",
+      "frequency_rank": 47,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "nov",
+      "target_lemma": "uj",
+      "pos": "adjective",
+      "frequency_rank": 48,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "star",
+      "target_lemma": "regi",
+      "pos": "adjective",
+      "frequency_rank": 49,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "lep",
+      "target_lemma": "szep",
+      "pos": "adjective",
+      "frequency_rank": 50,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "tezak",
+      "target_lemma": "nehez",
+      "pos": "adjective",
+      "frequency_rank": 51,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "lak",
+      "target_lemma": "konnyu",
+      "pos": "adjective",
+      "frequency_rank": 52,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "cist",
+      "target_lemma": "tiszta",
+      "pos": "adjective",
+      "frequency_rank": 53,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "prljav",
+      "target_lemma": "koszos",
+      "pos": "adjective",
+      "frequency_rank": 54,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "raditi",
+      "target_lemma": "dolgozni",
+      "pos": "verb",
+      "frequency_rank": 55,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "uciti",
+      "target_lemma": "tanulni",
+      "pos": "verb",
+      "frequency_rank": 56,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "citati",
+      "target_lemma": "olvasni",
+      "pos": "verb",
+      "frequency_rank": 57,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "pisati",
+      "target_lemma": "irni",
+      "pos": "verb",
+      "frequency_rank": 58,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "govoriti",
+      "target_lemma": "beszelni",
+      "pos": "verb",
+      "frequency_rank": 59,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "slusati",
+      "target_lemma": "hallgatni",
+      "pos": "verb",
+      "frequency_rank": 60,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "gledati",
+      "target_lemma": "nezni",
+      "pos": "verb",
+      "frequency_rank": 61,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "jesti",
+      "target_lemma": "enni",
+      "pos": "verb",
+      "frequency_rank": 62,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "piti",
+      "target_lemma": "inni",
+      "pos": "verb",
+      "frequency_rank": 63,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "spavati",
+      "target_lemma": "aludni",
+      "pos": "verb",
+      "frequency_rank": 64,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "ici",
+      "target_lemma": "menni",
+      "pos": "verb",
+      "frequency_rank": 65,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "doci",
+      "target_lemma": "jonni",
+      "pos": "verb",
+      "frequency_rank": 66,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "voziti",
+      "target_lemma": "vezetni",
+      "pos": "verb",
+      "frequency_rank": 67,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "kupiti",
+      "target_lemma": "vasarolni",
+      "pos": "verb",
+      "frequency_rank": 68,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "prodati",
+      "target_lemma": "eladni",
+      "pos": "verb",
+      "frequency_rank": 69,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "platiti",
+      "target_lemma": "fizetni",
+      "pos": "verb",
+      "frequency_rank": 70,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "otvoriti",
+      "target_lemma": "kinyitni",
+      "pos": "verb",
+      "frequency_rank": 71,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "zatvoriti",
+      "target_lemma": "becsukni",
+      "pos": "verb",
+      "frequency_rank": 72,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "voleti",
+      "target_lemma": "szeretni",
+      "pos": "verb",
+      "frequency_rank": 73,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "zeleti",
+      "target_lemma": "akarni",
+      "pos": "verb",
+      "frequency_rank": 74,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "moci",
+      "target_lemma": "tudni",
+      "pos": "verb",
+      "frequency_rank": 75,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "morati",
+      "target_lemma": "kell",
+      "pos": "verb",
+      "frequency_rank": 76,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "poceti",
+      "target_lemma": "kezdeni",
+      "pos": "verb",
+      "frequency_rank": 77,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "zavrsiti",
+      "target_lemma": "befejezni",
+      "pos": "verb",
+      "frequency_rank": 78,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "pitati",
+      "target_lemma": "kerdezni",
+      "pos": "verb",
+      "frequency_rank": 79,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "odgovoriti",
+      "target_lemma": "valaszolni",
+      "pos": "verb",
+      "frequency_rank": 80,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "pomoci",
+      "target_lemma": "segiteni",
+      "pos": "verb",
+      "frequency_rank": 81,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "cekati",
+      "target_lemma": "varni",
+      "pos": "verb",
+      "frequency_rank": 82,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "pronaci",
+      "target_lemma": "talalni",
+      "pos": "verb",
+      "frequency_rank": 83,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "izgubiti",
+      "target_lemma": "elvesziteni",
+      "pos": "verb",
+      "frequency_rank": 84,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "telefon",
+      "target_lemma": "telefon",
+      "pos": "noun",
+      "frequency_rank": 85,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "racunar",
+      "target_lemma": "szamitogep",
+      "pos": "noun",
+      "frequency_rank": 86,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "novac",
+      "target_lemma": "penz",
+      "pos": "noun",
+      "frequency_rank": 87,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "posao",
+      "target_lemma": "munka",
+      "pos": "noun",
+      "frequency_rank": 88,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "trziste",
+      "target_lemma": "piac",
+      "pos": "noun",
+      "frequency_rank": 89,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "bolnica",
+      "target_lemma": "korhaz",
+      "pos": "noun",
+      "frequency_rank": 90,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "lekar",
+      "target_lemma": "orvos",
+      "pos": "noun",
+      "frequency_rank": 91,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "glava",
+      "target_lemma": "fej",
+      "pos": "noun",
+      "frequency_rank": 92,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "ruka",
+      "target_lemma": "kez",
+      "pos": "noun",
+      "frequency_rank": 93,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "noga",
+      "target_lemma": "lab",
+      "pos": "noun",
+      "frequency_rank": 94,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "srce",
+      "target_lemma": "sziv",
+      "pos": "noun",
+      "frequency_rank": 95,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "auto",
+      "target_lemma": "auto",
+      "pos": "noun",
+      "frequency_rank": 96,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "voz",
+      "target_lemma": "vonat",
+      "pos": "noun",
+      "frequency_rank": 97,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "avion",
+      "target_lemma": "repulogep",
+      "pos": "noun",
+      "frequency_rank": 98,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "brod",
+      "target_lemma": "hajo",
+      "pos": "noun",
+      "frequency_rank": 99,
+      "quality_status": "reviewed"
+    },
+    {
+      "source_lemma": "stanica",
+      "target_lemma": "allomas",
+      "pos": "noun",
+      "frequency_rank": 100,
+      "quality_status": "reviewed"
+    }
+  ]
+}
